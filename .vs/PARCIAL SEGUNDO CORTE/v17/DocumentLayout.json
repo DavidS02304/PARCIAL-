@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jesus david\\source\\repos\\PARCIAL SEGUNDO CORTE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04413A75-EA7C-4B31-9B4A-5E52E47B6473}|PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.vcxproj|C:\\Users\\jesus david\\source\\repos\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04413A75-EA7C-4B31-9B4A-5E52E47B6473}|PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.vcxproj|solutionrelative:PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PARCIAL SEGUNDO CORTE.cpp",
+              "DocumentMoniker": "C:\\Users\\jesus david\\source\\repos\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp",
+              "RelativeDocumentMoniker": "PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp",
+              "ToolTip": "C:\\Users\\jesus david\\source\\repos\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp",
+              "RelativeToolTip": "PARCIAL SEGUNDO CORTE\\PARCIAL SEGUNDO CORTE.cpp",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAC4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-02T23:58:39.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
